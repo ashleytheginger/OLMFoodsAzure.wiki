@@ -1,4 +1,4 @@
-# Creating Test Plans
+# Test Plans
 When creating test plans, you need to determine how to organize the test plans and tests. 
 
 We will organize by All Test Cases, Sprint Work and Regression.
