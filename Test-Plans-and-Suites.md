@@ -1,5 +1,7 @@
 # Test Plans
 When creating test plans, you need to determine how to organize the test plans and tests. 
+![image](https://user-images.githubusercontent.com/124325832/222543183-2a06534b-0746-468f-b0ba-925f5d25f357.png)
+
 
 We will organize by All Test Cases, Sprint Work and Regression.
 
