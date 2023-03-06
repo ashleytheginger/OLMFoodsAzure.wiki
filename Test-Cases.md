@@ -2,6 +2,8 @@
 
 There are three ways to add test cases to Test Suites. One thing to note, is to never use the COPY TEST CASE option. This actually makes a duplicate Test Case, but gives it a new ID. This can cause issue of having multipel copies of the same test case, and makes it difficult to know which version is the correct test case. Instead, when adding test cases to test suties, use the Add Existing. Copy would be a good one to use, ONLY if you need to make a new test case identical but with a few slight changes. This would be to help save time.
 
+Shared Steps are an important part of creating test cases, as they help speed up the process of creating new test cases.
+
 ## Creating New Test Case in new test suite
 
 1. Open or Create a Test Suite.
@@ -9,4 +11,20 @@ There are three ways to add test cases to Test Suites. One thing to note, is to 
 ![image](https://user-images.githubusercontent.com/124325832/223160047-f9d5dacf-b595-4adf-b471-5504ec3d2793.png)
 ![image](https://user-images.githubusercontent.com/124325832/223159741-8795af37-572c-4f87-821c-9f9a1d6a326d.png)
 
-3. 
+3. Enter in a Title of the test case.
+4. Fill out all required fields.
+5. Make sure Steps tab is selected in top right. 
+6. Click in the Click or type here to add a step.
+![image](https://user-images.githubusercontent.com/124325832/223161075-7527950c-25d8-450c-87f2-ec7b6aba1463.png)
+
+7. Type in a step or click the "Create shared step" button. (See Shared Step section for details)
+![image](https://user-images.githubusercontent.com/124325832/223161378-713a3e9c-0fc2-4844-a215-7d360f173ddd.png)
+
+8. Continue to type in and add steps to the test case. 
+9. Once steps created, you get multiple tools available, Add Steps, Insert Shared Step, Create Shared Step, move step up and down, delete step, insert parameter, add attachment (This adds an attachment to the specific step), and font changes. 
+10. Click Summery and enter in a summary of the test case.
+11. Click Associated Automation and link any associated automation.
+12. Click Links, here you can link to existing Test Cases, User Stories, Epics etc. 
+13. Click Attachments, here you can add any type of attachment to the test case.
+
+## Creating Shared Steps
