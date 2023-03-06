@@ -39,3 +39,5 @@ Shared steps help save time not only in creating test cases, but if a step chang
 3. Give the Share Step a name using the Given gherkin language. Example: Given I am at the login screen.
 4. Type in and enter in all steps needed to make a shared step. These steps can be written in an instructional format and not using the Gherkin language.
 5. Click Save & Close or click Arrow to click Save.
+![image](https://user-images.githubusercontent.com/124325832/223167602-5772ad75-4f6c-43d0-8925-69f56dad3dd8.png)
+6. To the far right, is Test Cases, this will list every test case that uses the shared step, if already created and being used. 
