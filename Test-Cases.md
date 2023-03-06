@@ -41,3 +41,17 @@ Shared steps help save time not only in creating test cases, but if a step chang
 5. Click Save & Close or click Arrow to click Save.
 ![image](https://user-images.githubusercontent.com/124325832/223167602-5772ad75-4f6c-43d0-8925-69f56dad3dd8.png)
 6. To the far right, is Test Cases, this will list every test case that uses the shared step, if already created and being used. 
+
+## Adding Existing Test Cases
+It is important to use existing test cases as much as possible rather than creating new test cases every time. New test cases should be created when it is a new feature. However, if it is an enhancement to existing area, or testing a defect (if a test case found defect) link exist test cases. This also will show history of execution of re-used test cases. This is great for reporting, and giving insight on what could possibly be automated or if it finds defects often, could be a area of risk and help report risk assessments. 
+
+1. Open or Create a Test Suite.
+2. In the Center, click arrow next to New Test Case or in top right click arrow next to New Test Case and click Add existing test cases.
+![image](https://user-images.githubusercontent.com/124325832/223169102-4ef3b0eb-6b5b-4018-8854-46e017f83fa8.png)
+![image](https://user-images.githubusercontent.com/124325832/223169425-866638f7-b90e-46f9-ad49-d553509db0c7.png)
+
+3. Check the Query across projects check box.
+4. Add any needed clauses. Use ID or Key words in titles of test cases or an area path to filter what appears.
+5. Select single or multiple test cases by holding CTRL and clicking on test cases names.
+6. Click Add Test Cases.
+![image](https://user-images.githubusercontent.com/124325832/223171119-aa21a4d6-b901-46d3-a417-3bc35a340243.png)
