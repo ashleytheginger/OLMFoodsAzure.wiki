@@ -55,3 +55,18 @@ It is important to use existing test cases as much as possible rather than creat
 5. Select single or multiple test cases by holding CTRL and clicking on test cases names.
 6. Click Add Test Cases.
 ![image](https://user-images.githubusercontent.com/124325832/223171119-aa21a4d6-b901-46d3-a417-3bc35a340243.png)
+
+## Creating multiple test cases or editing multiple test cases.
+Using Grid view in test plans is a quick way to create multiple test cases, or edit multiple at a time. It is a great tool for when you are test planning and just creating the test cases based on scenarios and then add test steps later. It is displayed into multiple columns. Once items are added, and Save button is clicked, it will auto create multiple test cases, based on how many titles are created. 
+
+1. Open or Create a Test Suite.
+2. Click Grid View button.
+![image](https://user-images.githubusercontent.com/124325832/223171985-ebc23be3-aea2-481e-9b28-4e716234008d.png)
+
+3. Type in a test case title in the Title column.
+4. Type in steps in Action Steps. Note: Shared steps can only be added when existing in steps already in this view, or if added in the test case creation dialog in above sections.
+5. Type in expected results in Step Expected Result
+6. Once titles and/or steps are added, click Save.
+7. Once saved, IDs will be generated and are now test cases created. 
+![image](https://user-images.githubusercontent.com/124325832/223173523-41cea004-7135-4b1b-a596-4247f83bb0cd.png)
+8. Click Close Grid and will be brought back to main Test Plan view.
