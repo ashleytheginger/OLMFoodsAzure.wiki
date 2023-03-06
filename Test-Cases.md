@@ -7,7 +7,6 @@ There are three ways to add test cases to Test Suites. One thing to note, is to 
 1. Open or Create a Test Suite.
 2. In the Center, click New Test Case or in top right click New Test Case.
 ![image](https://user-images.githubusercontent.com/124325832/223160047-f9d5dacf-b595-4adf-b471-5504ec3d2793.png)
-
 ![image](https://user-images.githubusercontent.com/124325832/223159741-8795af37-572c-4f87-821c-9f9a1d6a326d.png)
 
 3. 
