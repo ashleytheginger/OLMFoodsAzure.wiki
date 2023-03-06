@@ -23,9 +23,19 @@ Shared Steps are an important part of creating test cases, as they help speed up
 8. Continue to type in and add steps to the test case using the Gherkin Language. 
 9. Once steps created, you get multiple tools available, Add Steps, Insert Shared Step, Create Shared Step, move step up and down, delete step, insert parameter, add attachment (This adds an attachment to the specific step), and font changes.
 10. Type in an Expected Result. Expected Results is where you type, the THEN Statements for Gherkin.
+![image](https://user-images.githubusercontent.com/124325832/223164981-d7234ebf-e95d-4635-b9d2-6a39fda2925c.png)
+
 11. Click Summery and enter in a summary of the test case.
 12. Click Associated Automation and link any associated automation.
 13. Click Links, here you can link to existing Test Cases, User Stories, Epics etc. 
 14. Click Attachments, here you can add any type of attachment to the test case.
+15. Click Save & Close or click Arrow to click Save.
 
 ## Creating Shared Steps
+Shared steps help save time not only in creating test cases, but if a step changes in a shared step that is linked in multiple test cases, it updates that shared step for ALL test cases using it. Saves time in maintaining test cases.
+1. Create a new test case, or open an existing.
+2. Click in the Click or Type here to add a step, click the Create shared step button.
+![image](https://user-images.githubusercontent.com/124325832/223166141-f6a2ebd1-4253-4b77-a228-cde8b9b81100.png)
+3. Give the Share Step a name using the Given gherkin language. Example: Given I am at the login screen.
+4. Type in and enter in all steps needed to make a shared step. These steps can be written in an instructional format and not using the Gherkin language.
+5. Click Save & Close or click Arrow to click Save.
